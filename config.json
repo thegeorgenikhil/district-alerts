@@ -1,15 +1,51 @@
 [
-    {
-        "name": "Many Many Happy Returns",
-        "slug_name": "many-many-happy-returns",
-        "code": "MV232856",
-        "city": "kochi",
-        "dates": [
-            "2026-12-04"
-        ],
-        "languages": [],
-        "found": false,
-        "failing": false,
-        "theatres": {}
+  {
+    "name": "Many Many Happy Returns",
+    "slug_name": "many-many-happy-returns",
+    "code": "MV232856",
+    "city": "kochi",
+    "dates": ["2026-12-04"],
+    "languages": [],
+    "found": false,
+    "failing": false,
+    "theatres": {
+      "2026-12-04": {
+        "PVR Forum Mall, NH 47, Kochi": {
+          "47324": "12:15 PM · SCREEN 2 · 2D · RECLINERS",
+          "47325": "10:10 AM · SCREEN 3 · 2D · RECLINERS",
+          "47326": "04:25 PM · SCREEN 3 · 2D · RECLINERS",
+          "47327": "11:00 PM · SCREEN 3 · 2D · RECLINERS",
+          "47328": "07:15 PM · SCREEN 9 · 2D · LUXE"
+        },
+        "PVR Lulu, Kochi (Audi 4, 9-All New 3D Projection)": {
+          "48759": "10:00 AM · AUDI 04 · 2D",
+          "48760": "12:20 PM · AUDI 05 · 2D",
+          "48761": "06:45 PM · AUDI 05 · 2D",
+          "48762": "04:05 PM · AUDI 08 · 2D · LUXE"
+        }
+      }
     }
+  },
+  {
+    "name": "Dune: Part One (2021)",
+    "slug_name": "dune-part-one-2021",
+    "code": "MV141858",
+    "city": "kochi",
+    "dates": ["2026-12-04", "2026-12-05", "2026-12-06"],
+    "languages": [],
+    "found": false,
+    "failing": false,
+    "theatres": {}
+  },
+  {
+    "name": "Dune: Part Two (2024)",
+    "slug_name": "dune-part-two-2024",
+    "code": "MV158908",
+    "city": "kochi",
+    "dates": ["2026-12-04", "2026-12-05", "2026-12-06"],
+    "languages": [],
+    "found": false,
+    "failing": false,
+    "theatres": {}
+  }
 ]
