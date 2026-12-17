@@ -134,6 +134,37 @@ yourself — the page works either way.
 
 3. Add the show `dates` (`YYYY-MM-DD` format) you want to track.
 
+### Finding movies with `pnpm movies`
+
+Instead of copying the slug and code from a URL, list what District has for a city:
+
+```bash
+pnpm --silent movies kochi              # now showing + releasing in the next 30 days
+pnpm --silent movies kochi --now        # only now showing
+pnpm --silent movies kochi --upcoming   # only upcoming
+pnpm --silent movies kochi --days 90    # upcoming releases in the next 90 days
+```
+
+It prints a JSON array on stdout (progress goes to stderr), one entry per movie:
+
+```json
+{
+  "name": "Athimanoharam",
+  "slug": "athimanoharam",
+  "code": "MV228541",
+  "status": "upcoming",
+  "release_date": "2026-12-24",
+  "languages": ["malayalam"],
+  "url": "https://www.district.in/movies/athimanoharam-movie-tickets-in-kochi-MV228541"
+}
+```
+
+`status` is `now_showing` or `upcoming`; `slug` and `code` are the `slug_name` and `code` for `config.json`. Upcoming titles without an announced date are left out, and the upcoming list is not limited to movies that will play in that city. For example, to find a movie by name:
+
+```bash
+pnpm --silent movies kochi | jq '.[] | select(.name | test("dune"; "i"))'
+```
+
 ### Choosing Dates
 
 `dates` must list every date you care about. A movie's first shows often open
