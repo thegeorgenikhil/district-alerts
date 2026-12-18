@@ -1,148 +1,16 @@
 [
     {
-        "name": "Athimanoharam",
-        "slug_name": "athimanoharam",
-        "code": "MV228541",
-        "city": "kochi",
-        "dates": [
-            "2026-12-24",
-            "2026-12-25"
-        ],
-        "languages": [],
-        "found": false,
-        "failing": false,
-        "theatres": {}
-    },
-    {
         "name": "Dune: Part Three",
         "slug_name": "dune-part-three",
         "code": "MV207332",
         "city": "kochi",
         "dates": [
-            "2026-12-19",
-            "2026-12-20",
             "2026-12-21"
         ],
         "languages": [],
         "found": false,
         "failing": false,
         "theatres": {
-            "2026-12-19": {
-                "PVR Forum Mall, NH 47, Kochi": {
-                    "47958": "12:40 PM · SCREEN 2 · 2D · RECLINERS",
-                    "47959": "04:00 PM · SCREEN 2 · 2D · RECLINERS",
-                    "47961": "10:45 PM · SCREEN 2 · 2D · RECLINERS",
-                    "47962": "09:40 AM · SCREEN 3 · 2D · RECLINERS",
-                    "47965": "07:50 PM · SCREEN 3 · 2D · RECLINERS",
-                    "47982": "08:40 AM · SCREEN 9 · 2D · LUXE",
-                    "47983": "12:00 PM · SCREEN 9 · 2D · LUXE",
-                    "47984": "03:20 PM · SCREEN 9 · 2D · LUXE",
-                    "47985": "06:45 PM · SCREEN 9 · 2D · LUXE",
-                    "47986": "10:10 PM · SCREEN 9 · 2D · LUXE"
-                },
-                "Joyalukkas Cinepolis VIP: Centre Square Mall, Kochi": {
-                    "5961": "09:45 AM · SCREEN 3 · 2D · DOLBY 7.1",
-                    "5962": "01:25 PM · SCREEN 3 · 2D · DOLBY 7.1",
-                    "5963": "04:40 PM · SCREEN 3 · 2D · DOLBY 7.1",
-                    "5964": "07:55 PM · SCREEN 3 · 2D · DOLBY 7.1",
-                    "5965": "11:15 PM · SCREEN 3 · 2D · DOLBY 7.1"
-                },
-                "Cinepolis Centre Square Mall, Ernakulam, Kochi": {
-                    "16209": "06:30 AM · IMAX · IMAX 2D · IMAX",
-                    "16210": "09:45 AM · IMAX · IMAX 2D · IMAX",
-                    "16211": "01:00 PM · IMAX · IMAX 2D · IMAX",
-                    "16212": "04:15 PM · IMAX · IMAX 2D · IMAX",
-                    "16213": "07:30 PM · IMAX · IMAX 2D · IMAX",
-                    "16214": "10:45 PM · IMAX · IMAX 2D · IMAX",
-                    "17584": "09:30 AM · SCREEN 8 · 2D · UPGRADED SOUND",
-                    "17585": "12:50 PM · SCREEN 8 · 2D · UPGRADED SOUND",
-                    "17586": "04:10 PM · SCREEN 8 · 2D · UPGRADED SOUND",
-                    "17587": "07:30 PM · SCREEN 8 · 2D · UPGRADED SOUND",
-                    "17588": "10:50 PM · SCREEN 8 · 2D · UPGRADED SOUND"
-                },
-                "PVR Mymoon, Kochi": {
-                    "2322": "09:00 AM · SCREEN 3 · 2D",
-                    "2323": "12:25 PM · SCREEN 3 · 2D",
-                    "2324": "03:50 PM · SCREEN 3 · 2D",
-                    "2325": "07:15 PM · SCREEN 3 · 2D",
-                    "2326": "10:40 PM · SCREEN 3 · 2D"
-                },
-                "PVR Oberon, Kochi (Audi 2-All New 3D Projection)": {
-                    "22357": "09:30 AM · SCREEN 1 · 2D",
-                    "22358": "12:45 PM · SCREEN 1 · 2D",
-                    "22359": "04:10 PM · SCREEN 1 · 2D",
-                    "22360": "07:35 PM · SCREEN 1 · 2D",
-                    "22361": "11:00 PM · SCREEN 1 · 2D"
-                },
-                "PVR Lulu, Kochi (Audi 4, 9-All New 3D Projection)": {
-                    "48490": "01:45 PM · AUDI 07 4DX · 4DX-2D",
-                    "48492": "08:25 PM · AUDI 07 4DX · 4DX-2D",
-                    "49284": "09:35 AM · AUDI 09 · 2D · LUXE",
-                    "49285": "12:55 PM · AUDI 09 · 2D · LUXE",
-                    "49286": "04:20 PM · AUDI 09 · 2D · LUXE",
-                    "49288": "11:10 PM · AUDI 09 · 2D · LUXE",
-                    "49302": "09:00 AM · AUDI 05 · 2D",
-                    "49304": "03:50 PM · AUDI 05 · 2D",
-                    "49306": "10:15 PM · AUDI 05 · 2D"
-                }
-            },
-            "2026-12-20": {
-                "PVR Forum Mall, NH 47, Kochi": {
-                    "47967": "09:40 AM · SCREEN 3 · 2D · RECLINERS",
-                    "47970": "07:50 PM · SCREEN 3 · 2D · RECLINERS",
-                    "47987": "08:40 AM · SCREEN 9 · 2D · LUXE",
-                    "47988": "12:00 PM · SCREEN 9 · 2D · LUXE",
-                    "47989": "03:20 PM · SCREEN 9 · 2D · LUXE",
-                    "47990": "06:45 PM · SCREEN 9 · 2D · LUXE",
-                    "47991": "10:10 PM · SCREEN 9 · 2D · LUXE",
-                    "47993": "12:40 PM · SCREEN 2 · 2D · RECLINERS",
-                    "47994": "04:00 PM · SCREEN 2 · 2D · RECLINERS",
-                    "47996": "10:45 PM · SCREEN 2 · 2D · RECLINERS"
-                },
-                "Joyalukkas Cinepolis VIP: Centre Square Mall, Kochi": {
-                    "5971": "09:45 AM · SCREEN 3 · 2D · DOLBY 7.1",
-                    "5972": "01:25 PM · SCREEN 3 · 2D · DOLBY 7.1",
-                    "5973": "04:40 PM · SCREEN 3 · 2D · DOLBY 7.1",
-                    "5974": "07:55 PM · SCREEN 3 · 2D · DOLBY 7.1",
-                    "5975": "11:15 PM · SCREEN 3 · 2D · DOLBY 7.1"
-                },
-                "Cinepolis Centre Square Mall, Ernakulam, Kochi": {
-                    "16215": "06:30 AM · IMAX · IMAX 2D · IMAX",
-                    "16216": "09:45 AM · IMAX · IMAX 2D · IMAX",
-                    "16217": "01:00 PM · IMAX · IMAX 2D · IMAX",
-                    "16218": "04:15 PM · IMAX · IMAX 2D · IMAX",
-                    "16219": "07:30 PM · IMAX · IMAX 2D · IMAX",
-                    "16220": "10:45 PM · IMAX · IMAX 2D · IMAX",
-                    "17589": "09:30 AM · SCREEN 8 · 2D · UPGRADED SOUND",
-                    "17590": "12:50 PM · SCREEN 8 · 2D · UPGRADED SOUND",
-                    "17591": "04:10 PM · SCREEN 8 · 2D · UPGRADED SOUND",
-                    "17592": "07:30 PM · SCREEN 8 · 2D · UPGRADED SOUND",
-                    "17593": "10:50 PM · SCREEN 8 · 2D · UPGRADED SOUND"
-                },
-                "PVR Mymoon, Kochi": {
-                    "2327": "09:00 AM · SCREEN 3 · 2D",
-                    "2328": "12:25 PM · SCREEN 3 · 2D",
-                    "2329": "03:50 PM · SCREEN 3 · 2D",
-                    "2330": "07:15 PM · SCREEN 3 · 2D",
-                    "2331": "10:40 PM · SCREEN 3 · 2D"
-                },
-                "PVR Oberon, Kochi (Audi 2-All New 3D Projection)": {
-                    "22362": "09:30 AM · SCREEN 1 · 2D",
-                    "22363": "12:45 PM · SCREEN 1 · 2D",
-                    "22364": "04:10 PM · SCREEN 1 · 2D"
-                },
-                "PVR Lulu, Kochi (Audi 4, 9-All New 3D Projection)": {
-                    "48496": "01:45 PM · AUDI 07 4DX · 4DX-2D",
-                    "48498": "08:25 PM · AUDI 07 4DX · 4DX-2D",
-                    "49289": "09:35 AM · AUDI 09 · 2D · LUXE",
-                    "49290": "12:55 PM · AUDI 09 · 2D · LUXE",
-                    "49291": "04:20 PM · AUDI 09 · 2D · LUXE",
-                    "49293": "11:10 PM · AUDI 09 · 2D · LUXE",
-                    "49307": "09:00 AM · AUDI 05 · 2D",
-                    "49309": "03:50 PM · AUDI 05 · 2D",
-                    "49311": "10:15 PM · AUDI 05 · 2D"
-                }
-            },
             "2026-12-21": {
                 "PVR Mymoon, Kochi": {
                     "2332": "05:05 PM · SCREEN 4 · 2D · PXL"
